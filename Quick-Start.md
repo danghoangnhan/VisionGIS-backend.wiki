@@ -1,5 +1,3 @@
-# Quick Start
-
 ## 1. Set up a model (one command)
 
 ```bash
